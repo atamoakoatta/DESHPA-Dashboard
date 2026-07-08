@@ -1,0 +1,23 @@
+{
+  "name": "deshpa-billing-dashboard",
+  "version": "1.0.0",
+  "description": "DESHPA Billing Dashboard — Tebra SOAP API integration layer",
+  "main": "tebra-api.js",
+  "scripts": {
+    "start": "node tebra-api.js",
+    "dev": "nodemon tebra-api.js",
+    "test:api": "node test-connection.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "soap": "^1.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
